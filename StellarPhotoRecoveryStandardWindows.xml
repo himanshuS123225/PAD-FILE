@@ -1,0 +1,313 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>RoboSoft 4.0.797</MASTER_PAD_EDITOR>
+    <MASTER_PAD_EDITOR_URL>http://robosoft.rudenko.com</MASTER_PAD_EDITOR_URL>
+    <MASTER_PAD_INFO>Portable Application Description, or PAD for short, is a data set that is used by shareware authors to disseminate information to anyone interested in their software products. To find out more go to http://www.asp-shareware.org/pad</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <RoboSoft>
+    <Company_UIN>CMP-014C07B3788</Company_UIN>
+    <Company_Description></Company_Description>
+    <Product_UIN>APP-0156065A64D</Product_UIN>
+    <Search_String>Stellar Photo Recovery Standard- Windows</Search_String>
+    <Publish_on_CD>FALSE</Publish_on_CD>
+    <RSProductType></RSProductType>
+    <Press_Release_Search_String></Press_Release_Search_String>
+    <NewsFeed_Search_String></NewsFeed_Search_String>
+    <Search_Engine_Search_String></Search_Engine_Search_String>
+    <Web_Directories_Search_String></Web_Directories_Search_String>
+    <Search_String_Unique></Search_String_Unique>
+    <Comments_For_Reviewer></Comments_For_Reviewer>
+    <Backlink></Backlink>
+  </RoboSoft>
+  <Company_Info>
+    <Company_Name>Stellar Data Recovery Inc</Company_Name>
+    <Address_1>10301 Northwest Freeway</Address_1>
+    <Address_2>Suite 314</Address_2>
+    <City_Town>Houston</City_Town>
+    <State_Province>Texas </State_Province>
+    <Zip_Postal_Code>77092-8227</Zip_Postal_Code>
+    <Country>United States of America</Country>
+    <Company_WebSite_URL>http://www.stellardata-recovery.com/</Company_WebSite_URL>
+    <Contact_Info>
+      <Contact_First_Name>Sunil</Contact_First_Name>
+      <Contact_Last_Name>Chandna</Contact_Last_Name>
+      <Contact_Email>partners@stellarinfo.com</Contact_Email>
+      <Author_First_Name>Sunil</Author_First_Name>
+      <Author_Last_Name>Chandna</Author_Last_Name>
+      <Author_Email>partners@stellarinfo.com</Author_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Sales_Email>partners@stellarinfo.com</Sales_Email>
+      <Support_Email>partners@stellarinfo.com</Support_Email>
+      <General_Email>partners@stellarinfo.com</General_Email>
+      <Sales_Phone>+91-921-395-5509</Sales_Phone>
+      <Support_Phone>+91-921-395-5509</Support_Phone>
+      <General_Phone>+91-921-395-5509</General_Phone>
+      <Fax_Phone>+91-921-395-5509</Fax_Phone>
+    </Support_Info>
+    <GooglePlusPage></GooglePlusPage>
+    <LinkedinPage></LinkedinPage>
+    <TwitterCompanyPage></TwitterCompanyPage>
+    <FacebookCompanyPage></FacebookCompanyPage>
+    <CompanyStorePage></CompanyStorePage>
+  </Company_Info>
+  <Affiliates>
+    <Affiliates_FORM>Y</Affiliates_FORM>
+    <Affiliates_FORM_VER>1.4</Affiliates_FORM_VER>
+    <Affiliates_VERSION>1.4</Affiliates_VERSION>
+    <Affiliates_URL>http://www.asp-shareware.org/pad/extensions/Affiliates.htm</Affiliates_URL>
+    <Affiliates_Avangate_Order_Page>https://secure.avangate.com/order/checkout.php?PRODS=4605232&amp;QTY=1&amp;CART=1</Affiliates_Avangate_Order_Page>
+    <Affiliates_Avangate_Vendor_ID>STELLARI</Affiliates_Avangate_Vendor_ID>
+    <Affiliates_Avangate_Product_ID>4605232</Affiliates_Avangate_Product_ID>
+    <Affiliates_Avangate_Maximum_Commission_Rate>30</Affiliates_Avangate_Maximum_Commission_Rate>
+    <Affiliates_Information_Page></Affiliates_Information_Page>
+    <Affiliates_Cleverbridge_Order_Page></Affiliates_Cleverbridge_Order_Page>
+    <Affiliates_Cleverbridge_Vendor_ID></Affiliates_Cleverbridge_Vendor_ID>
+    <Affiliates_Cleverbridge_Product_ID></Affiliates_Cleverbridge_Product_ID>
+    <Affiliates_Cleverbridge_Maximum_Commission_Rate></Affiliates_Cleverbridge_Maximum_Commission_Rate>
+    <Affiliates_clixGalore_Order_Page></Affiliates_clixGalore_Order_Page>
+    <Affiliates_clixGalore_Vendor_ID></Affiliates_clixGalore_Vendor_ID>
+    <Affiliates_clixGalore_Product_ID></Affiliates_clixGalore_Product_ID>
+    <Affiliates_clixGalore_Maximum_Commission_Rate></Affiliates_clixGalore_Maximum_Commission_Rate>
+    <Affiliates_CommissionJunction_Order_Page></Affiliates_CommissionJunction_Order_Page>
+    <Affiliates_CommissionJunction_Vendor_ID></Affiliates_CommissionJunction_Vendor_ID>
+    <Affiliates_CommissionJunction_Product_ID></Affiliates_CommissionJunction_Product_ID>
+    <Affiliates_CommissionJunction_Maximum_Commission_Rate></Affiliates_CommissionJunction_Maximum_Commission_Rate>
+    <Affiliates_LinkShare_Order_Page></Affiliates_LinkShare_Order_Page>
+    <Affiliates_LinkShare_Vendor_ID></Affiliates_LinkShare_Vendor_ID>
+    <Affiliates_LinkShare_Product_ID></Affiliates_LinkShare_Product_ID>
+    <Affiliates_LinkShare_Maximum_Commission_Rate></Affiliates_LinkShare_Maximum_Commission_Rate>
+    <Affiliates_OneNetworkDirect_Order_Page></Affiliates_OneNetworkDirect_Order_Page>
+    <Affiliates_OneNetworkDirect_Vendor_ID></Affiliates_OneNetworkDirect_Vendor_ID>
+    <Affiliates_OneNetworkDirect_Product_ID></Affiliates_OneNetworkDirect_Product_ID>
+    <Affiliates_OneNetworkDirect_Maximum_Commission_Rate></Affiliates_OneNetworkDirect_Maximum_Commission_Rate>
+    <Affiliates_Plimus_Order_Page></Affiliates_Plimus_Order_Page>
+    <Affiliates_Plimus_Vendor_ID></Affiliates_Plimus_Vendor_ID>
+    <Affiliates_Plimus_Product_ID></Affiliates_Plimus_Product_ID>
+    <Affiliates_Plimus_Maximum_Commission_Rate></Affiliates_Plimus_Maximum_Commission_Rate>
+    <Affiliates_Shareasale_Order_Page></Affiliates_Shareasale_Order_Page>
+    <Affiliates_Shareasale_Vendor_ID></Affiliates_Shareasale_Vendor_ID>
+    <Affiliates_Shareasale_Product_ID></Affiliates_Shareasale_Product_ID>
+    <Affiliates_Shareasale_Maximum_Commission_Rate></Affiliates_Shareasale_Maximum_Commission_Rate>
+    <Affiliates_BMTMicro_Order_Page></Affiliates_BMTMicro_Order_Page>
+    <Affiliates_BMTMicro_Vendor_ID></Affiliates_BMTMicro_Vendor_ID>
+    <Affiliates_BMTMicro_Product_ID></Affiliates_BMTMicro_Product_ID>
+    <Affiliates_BMTMicro_Maximum_Commission_Rate></Affiliates_BMTMicro_Maximum_Commission_Rate>
+    <Affiliates_DigiBuy_Order_Page></Affiliates_DigiBuy_Order_Page>
+    <Affiliates_DigiBuy_Vendor_ID></Affiliates_DigiBuy_Vendor_ID>
+    <Affiliates_DigiBuy_Product_ID></Affiliates_DigiBuy_Product_ID>
+    <Affiliates_DigiBuy_Maximum_Commission_Rate></Affiliates_DigiBuy_Maximum_Commission_Rate>
+    <Affiliates_DigitalCandle_Order_Page></Affiliates_DigitalCandle_Order_Page>
+    <Affiliates_DigitalCandle_Vendor_ID></Affiliates_DigitalCandle_Vendor_ID>
+    <Affiliates_DigitalCandle_Product_ID></Affiliates_DigitalCandle_Product_ID>
+    <Affiliates_DigitalCandle_Maximum_Commission_Rate></Affiliates_DigitalCandle_Maximum_Commission_Rate>
+    <Affiliates_Emetrix_Order_Page></Affiliates_Emetrix_Order_Page>
+    <Affiliates_Emetrix_Vendor_ID></Affiliates_Emetrix_Vendor_ID>
+    <Affiliates_Emetrix_Product_ID></Affiliates_Emetrix_Product_ID>
+    <Affiliates_Emetrix_Maximum_Commission_Rate></Affiliates_Emetrix_Maximum_Commission_Rate>
+    <Affiliates_eSellerate_Order_Page></Affiliates_eSellerate_Order_Page>
+    <Affiliates_eSellerate_Vendor_ID></Affiliates_eSellerate_Vendor_ID>
+    <Affiliates_eSellerate_Product_ID></Affiliates_eSellerate_Product_ID>
+    <Affiliates_eSellerate_Maximum_Commission_Rate></Affiliates_eSellerate_Maximum_Commission_Rate>
+    <Affiliates_Kagi_Order_Page></Affiliates_Kagi_Order_Page>
+    <Affiliates_Kagi_Vendor_ID></Affiliates_Kagi_Vendor_ID>
+    <Affiliates_Kagi_Product_ID></Affiliates_Kagi_Product_ID>
+    <Affiliates_Kagi_Maximum_Commission_Rate></Affiliates_Kagi_Maximum_Commission_Rate>
+    <Affiliates_NorthStarSol_Order_Page></Affiliates_NorthStarSol_Order_Page>
+    <Affiliates_NorthStarSol_Vendor_ID></Affiliates_NorthStarSol_Vendor_ID>
+    <Affiliates_NorthStarSol_Product_ID></Affiliates_NorthStarSol_Product_ID>
+    <Affiliates_NorthStarSol_Maximum_Commission_Rate></Affiliates_NorthStarSol_Maximum_Commission_Rate>
+    <Affiliates_Order1_Order_Page></Affiliates_Order1_Order_Page>
+    <Affiliates_Order1_Vendor_ID></Affiliates_Order1_Vendor_ID>
+    <Affiliates_Order1_Product_ID></Affiliates_Order1_Product_ID>
+    <Affiliates_Order1_Maximum_Commission_Rate></Affiliates_Order1_Maximum_Commission_Rate>
+    <Affiliates_Osolis_Order_Page></Affiliates_Osolis_Order_Page>
+    <Affiliates_Osolis_Vendor_ID></Affiliates_Osolis_Vendor_ID>
+    <Affiliates_Osolis_Product_ID></Affiliates_Osolis_Product_ID>
+    <Affiliates_Osolis_Maximum_Commission_Rate></Affiliates_Osolis_Maximum_Commission_Rate>
+    <Affiliates_Regnet_Order_Page></Affiliates_Regnet_Order_Page>
+    <Affiliates_Regnet_Vendor_ID></Affiliates_Regnet_Vendor_ID>
+    <Affiliates_Regnet_Product_ID></Affiliates_Regnet_Product_ID>
+    <Affiliates_Regnet_Maximum_Commission_Rate></Affiliates_Regnet_Maximum_Commission_Rate>
+    <Affiliates_Regnow_Order_Page></Affiliates_Regnow_Order_Page>
+    <Affiliates_Regnow_Vendor_ID></Affiliates_Regnow_Vendor_ID>
+    <Affiliates_Regnow_Product_ID></Affiliates_Regnow_Product_ID>
+    <Affiliates_Regnow_Maximum_Commission_Rate></Affiliates_Regnow_Maximum_Commission_Rate>
+    <Affiliates_Regsoft_Order_Page></Affiliates_Regsoft_Order_Page>
+    <Affiliates_Regsoft_Vendor_ID></Affiliates_Regsoft_Vendor_ID>
+    <Affiliates_Regsoft_Product_ID></Affiliates_Regsoft_Product_ID>
+    <Affiliates_Regsoft_Maximum_Commission_Rate></Affiliates_Regsoft_Maximum_Commission_Rate>
+    <Affiliates_ShareIt_Order_Page></Affiliates_ShareIt_Order_Page>
+    <Affiliates_ShareIt_Vendor_ID></Affiliates_ShareIt_Vendor_ID>
+    <Affiliates_ShareIt_Product_ID></Affiliates_ShareIt_Product_ID>
+    <Affiliates_ShareIt_Maximum_Commission_Rate></Affiliates_ShareIt_Maximum_Commission_Rate>
+    <Affiliates_SWReg_Order_Page></Affiliates_SWReg_Order_Page>
+    <Affiliates_SWReg_Vendor_ID></Affiliates_SWReg_Vendor_ID>
+    <Affiliates_SWReg_Product_ID></Affiliates_SWReg_Product_ID>
+    <Affiliates_SWReg_Maximum_Commission_Rate></Affiliates_SWReg_Maximum_Commission_Rate>
+    <Affiliates_V-Share_Order_Page></Affiliates_V-Share_Order_Page>
+    <Affiliates_V-Share_Vendor_ID></Affiliates_V-Share_Vendor_ID>
+    <Affiliates_V-Share_Product_ID></Affiliates_V-Share_Product_ID>
+    <Affiliates_V-Share_Maximum_Commission_Rate></Affiliates_V-Share_Maximum_Commission_Rate>
+    <Affiliates_VFree_Order_Page></Affiliates_VFree_Order_Page>
+    <Affiliates_VFree_Vendor_ID></Affiliates_VFree_Vendor_ID>
+    <Affiliates_VFree_Product_ID></Affiliates_VFree_Product_ID>
+    <Affiliates_VFree_Maximum_Commission_Rate></Affiliates_VFree_Maximum_Commission_Rate>
+    <Affiliates_Yaskifo_Order_Page></Affiliates_Yaskifo_Order_Page>
+    <Affiliates_Yaskifo_Vendor_ID></Affiliates_Yaskifo_Vendor_ID>
+    <Affiliates_Yaskifo_Product_ID></Affiliates_Yaskifo_Product_ID>
+    <Affiliates_Yaskifo_Maximum_Commission_Rate></Affiliates_Yaskifo_Maximum_Commission_Rate>
+    <Affiliates_iPortis_Order_Page></Affiliates_iPortis_Order_Page>
+    <Affiliates_iPortis_Vendor_ID></Affiliates_iPortis_Vendor_ID>
+    <Affiliates_iPortis_Product_ID></Affiliates_iPortis_Product_ID>
+    <Affiliates_iPortis_Maximum_Commission_Rate></Affiliates_iPortis_Maximum_Commission_Rate>
+  </Affiliates>
+  <NewsFeed>
+    <NewsFeed_FORM>Y</NewsFeed_FORM>
+    <NewsFeed_VERSION>1.0</NewsFeed_VERSION>
+    <NewsFeed_URL>http://Submit-Everywhere.com/extensions/NewsFeed.htm</NewsFeed_URL>
+    <NewsFeed_DESCRIPTION>This PAD extension allows you to add your RSS and Atom news feeds info into your PAD file. This info can be used by RSS feed submission software or by feed directories themselves.</NewsFeed_DESCRIPTION>
+    <NewsFeed_Type>RSS 0.90</NewsFeed_Type>
+    <NewsFeed_Language>English</NewsFeed_Language>
+    <NewsFeed_Purpose>News</NewsFeed_Purpose>
+    <NewsFeed_Author_Email>partners@stellarinfo.com</NewsFeed_Author_Email>
+    <NewsFeed_Author_First_Name>Sunil</NewsFeed_Author_First_Name>
+    <NewsFeed_Author_Last_Name>Chandna</NewsFeed_Author_Last_Name>
+    <NewsFeed_Feed_URL></NewsFeed_Feed_URL>
+    <NewsFeed_Site_Name></NewsFeed_Site_Name>
+    <NewsFeed_Site_URL></NewsFeed_Site_URL>
+    <NewsFeed_Title></NewsFeed_Title>
+    <NewsFeed_Description_70></NewsFeed_Description_70>
+    <NewsFeed_Description_250></NewsFeed_Description_250>
+  </NewsFeed>
+  <PAD_Certification_Promotion>
+    <Apply_For_Certification>N</Apply_For_Certification>
+  </PAD_Certification_Promotion>
+  <Program_Info>
+    <File_Info>
+      <Automatically_Detect_File_Size>Y</Automatically_Detect_File_Size>
+      <File_Size_Bytes>4833712</File_Size_Bytes>
+      <File_Size_K>4720</File_Size_K>
+      <File_Size_MB>4.61</File_Size_MB>
+      <Filename_Versioned></Filename_Versioned>
+      <Filename_Previous></Filename_Previous>
+      <Filename_Generic></Filename_Generic>
+      <Filename_Long></Filename_Long>
+    </File_Info>
+    <Program_Target_Platform>Windows</Program_Target_Platform>
+    <Program_Name>Stellar Photo Recovery Standard Windows</Program_Name>
+    <Program_Version>12.3.0.2</Program_Version>
+    <Program_Release_Month>10</Program_Release_Month>
+    <Program_Release_Day>11</Program_Release_Day>
+    <Program_Release_Year>2025</Program_Release_Year>
+    <Program_Cost_Dollars>39.99</Program_Cost_Dollars>
+    <Program_Type>Demo</Program_Type>
+    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Windows 11, 10, 8.1, 8 and Windows Server 2022, 2019, 2016</Program_OS_Support>
+    <Program_Language>English, Deutsch, Français, Italiano, Español, 日本語 , 한국어, Português Brasileiro, Dutch, हिंदी</Program_Language>
+    <Program_Change_Info>Support of Apple M1 Chip machine.
+Support of T2 Security Chip machine.</Program_Change_Info>
+    <Program_System_Requirements>Processor: Intel compatible (x86, x64);Operating System:Windows 11,10, 8.1, 8, Memory:4 GB minimum</Program_System_Requirements>
+    <Program_Category_Class>System Utilities::Backup &amp; Restore</Program_Category_Class>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+      <Expire_Based_On>Days</Expire_Based_On>
+      <Expire_Count></Expire_Count>
+      <Expire_Other_Info></Expire_Other_Info>
+      <Expire_Month></Expire_Month>
+      <Expire_Day></Expire_Day>
+      <Expire_Year></Expire_Year>
+    </Expire_Info>
+    <Program_Categories>Backup,Restore,System,Utilities</Program_Categories>
+    <Limitations>no limits</Limitations>
+    <Program_Cost_Other_Code></Program_Cost_Other_Code>
+    <Program_Cost_Other></Program_Cost_Other>
+    <Awards></Awards>
+    <Program_Specific_Category></Program_Specific_Category>
+    <Includes_JAVA_VM></Includes_JAVA_VM>
+    <Includes_VB_Runtime></Includes_VB_Runtime>
+    <Includes_DirectX></Includes_DirectX>
+    <FacebookProductPage></FacebookProductPage>
+    <GooglePlusProductPage></GooglePlusProductPage>
+  </Program_Info>
+  <Dynamic_PAD>
+    <Dynamic_Distributive>N</Dynamic_Distributive>
+  </Dynamic_PAD>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://www.stellardata-recovery.com/photo-recovery-win.php</Application_Info_URL>
+      <Application_Order_URL>https://www.stellardata-recovery.com/build/photorecovery-windows-platinum-buy-now.php</Application_Order_URL>
+      <Application_Screenshot_URL>https://www.stellarinfo.com/public/image/catalog/screenshot/photo-recovery-win/photo-standard-screen1.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://www.stellardata-recovery.com/public/image/catalog//boxshot/Photo-Recovery-win.png</Application_Icon_URL>
+      <Application_XML_File_URL>http://stellar-info.com/pad/StellarPhotoRecoveryStandardWindows.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://cloud.stellardatarecovery.com/avangate/StellarPhotoRecoveryStandardWindows.exe</Primary_Download_URL>
+      <Secondary_Download_URL></Secondary_Download_URL>
+      <Additional_Download_URL_1></Additional_Download_URL_1>
+      <Additional_Download_URL_2></Additional_Download_URL_2>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <EULA>License Agreement - Stellar Data Recovery Stellar Data Recovery Copyright Stellar Information Technology Private Limited. INDIA www.stellarinfo.com All rights reserved. All product names mentioned herein are the trademarks of their respective owners. This license applies to the standard-licensed version of Stellar Data Recovery. Your Agreement to this License You should carefully read the following terms and conditions before using, installing or distributing this software, unless you have a different license agreement signed by Stellar Information Technology Private Limited. If you do not agree to all of the terms and conditions of this License then do not copy, install, distribute or use any copy of Stellar Data Recovery with which this License is included, you may return the complete package unused without requesting an activation key within 30 days after purchase for a full refund of your payment. The terms and conditions of this License describe the permitted use and users of each Licensed Copy of Stellar Data Recovery. For purposes of this License, if you have a valid single-user license, you have the right to use a single Licensed Copy of Stellar Data Recovery. If you or your organization has a valid multi-user license, then you or your organization has the right to use up to a number of Licensed Copies of Stellar Data Recovery equal to the number of copies indicated in the documents issued by Stellar when granting the license. Scope of License Each Licensed Copy of Stellar Data Recovery may either be used by a single person or used non-simultaneously by multiple people who use the software personally installed on a single workstation. This is not a concurrent use license. All rights of any kind in Stellar Data Recovery, which are not expressly granted in this license, are entirely and exclusively reserved to and by Stellar Information Technology Private Limited. You shall not rent, lease, modify, translate, reverse engineer, decompile, disassemble or create derivative works based on Stellar Data Recovery nor permit anyone else to do so. You shall not make access to Stellar Data Recovery available to others in connection with a service bureau, application service provider or similar business nor permit anyone else to do so. Warranty Disclaimers and Liability Limitations Stellar Data Recovery and all accompanying software, files, data and materials are distributed and provided AS IS and with no warranties of any kind, whether expressed or implied. You acknowledge that good data processing procedure dictates that any program including Stellar Data Recovery must be thoroughly tested with non-critical data before there is any reliance on it and you hereby assume the entire risk of all use of the copies of Stellar Data Recovery covered by this License. This disclaimer of warranty constitutes an essential part of this License. In addition, in no event does Stellar authorize you or anyone else to use Stellar Data Recovery in applications or systems where its failure to perform can reasonably be expected to result in a significant physical injury or in loss of life. Any such use is entirely at your own risk and you would not hold Stellar responsible for any and all claims or losses relating to such unauthorized use. In no event shall Stellar Information Technology Private Limited or its suppliers be liable for any special, incidental, indirect, or consequential damages whatsoever (including, without limitation, damages for loss of business profits, business interruption, loss of business information, or any other pecuniary loss) arising out of the use of or inability to use the software product or the provision of or failure to provide support services, even if Stellar Information Technology Private Limited has been advised of the possibility of such damages. In any case, Stellar Information Technology Private Limited's entire liability under any provision shall be limited to the amount actually paid by you for the software product. General This License is the complete statement of the agreement between the parties on the subject matter and merges and supersedes all other or prior understandings, purchase orders, agreements and arrangements. This License shall be governed by the laws of the State of Delhi, India. Exclusive jurisdiction and venue for all matters relating to this License shall be in courts and fora located in the State of Delhi, India and you consent to such jurisdiction and venue. There are no third party beneficiaries of any promises, obligations or representations made by Stellar herein. Any waiver by Stellar of any violation of this License by you shall not constitute nor contribute to a waiver by Stellar of any other or future violation of the same provision or any other provision of this License. Copyright Stellar Information Technology Private Limited. All rights reserved.</EULA>
+    <Distribution_Permissions></Distribution_Permissions>
+  </Permissions>
+  <AppStore>
+    <AppStore_AppID></AppStore_AppID>
+    <AppStore_Category></AppStore_Category>
+    <AppStore_Info_URL></AppStore_Info_URL>
+    <AppStore_Download_URL></AppStore_Download_URL>
+    <AppStore_Promo_Code_1></AppStore_Promo_Code_1>
+    <AppStore_Promo_Code_2></AppStore_Promo_Code_2>
+    <AppStore_Promo_Code_3></AppStore_Promo_Code_3>
+    <AppStore_Supported_Devices></AppStore_Supported_Devices>
+    <AppStore_Other_Applications></AppStore_Other_Applications>
+    <AppStore_Advantages_And_Unique_Features></AppStore_Advantages_And_Unique_Features>
+    <AppStore_Awards_And_Ratings></AppStore_Awards_And_Ratings>
+  </AppStore>
+  <Program_Descriptions>
+    <English>
+      <Keywords>photo recovery, photo recovery software, deleted photo recovery, recover photo, Stellar photo recovery</Keywords>
+      <Char_Desc_45>Recover Lost Photo, Video, and Audio Files</Char_Desc_45>
+      <Char_Desc_80>Fast way to Recover Lost Photos, Videos, and Music files from Any Storage Media</Char_Desc_80>
+      <Char_Desc_250>Stellar Photo Recovery Software is an advanced do-it-yourself utility that recovers photos, videos, and audio files lost due to deletion, corruption, or formatting of the HDD, SSD, 4K Hard Drives, USB Drives, SD Cards, etc.</Char_Desc_250>
+      <Char_Desc_450>Stellar Photo Recovery is an award-winning software, applauded for its high success rate and powerful features. It even restores lost photos, videos and audio files deleted from Recycle Bin. You can recover lost files from JPEG, RAW, TIFF, PNG, MP4, MOV, etc. The software is easy to use with 3 steps recovery process- Select, Scan, &amp; Recover. It can recover thousands of multimedia files from any storage media including BitLocker encrypted drives.</Char_Desc_450>
+      <Char_Desc_2000>Stellar Photo Recovery is an advanced photo, video, and audio recovery tool for complex data loss situations. It delivers a high success rate and boasts an array of powerful features to facilitate recovery from large-capacity storage drives up to 4 TB. The software supports recovery from formatted, corrupt, inaccessible RAW and BitLocker encrypted HDD, SSD, 4K Hard Drives, USB Drives, SD Cards, etc. Stellar Photo Recovery is the best choice to recover camera RAW files as well as raster and vector images. The software supports all popular brands of smartphones, cameras, and drones such as Canon, Nikon, Sony, Samsung, DJI, Parrot, etc. Easy-to-navigate interface, customized scanning process, flexibility to save recovered files at a desired location, and recovery of all known and unknown file formats make Stellar Photo Recovery a user-friendly software. The fast scanning speed restores thousands of photos, videos, and music files in just a few minutes. Plus, you get back your photos and videos with their original date/time stamp along with the resolution, camera name and model, if available. The software maintains the original quality of the recovered photos and videos. Other distinct features include preview of the found media files; Deep Scan - in case you do not get the desired results in an initial quick scan; SMART information of drives; and provision to Save Scan and Resume Recovery later at your convenience. Furthermore, it lets you protect photos and videos stored on a drive that has developed bad sectors. You can create an image of the storage device, save it, and perform recovery from it at any time. Video tutorials and user guide are available along with a highly responsive 24X5 customer support. Stellar Photo Recovery is 100% secure and safe to download. You can download the free demo version to try out its superior data recovery capabilities before buying.</Char_Desc_2000>
+    </English>
+    <French>
+      <Keywords>récupération de photos, logiciel de récupération de photos, récupération de photos supprimées, récupérer des photos, récupération de photos Stellar</Keywords>
+      <Char_Desc_80>Récupérer des fichiers de photos, de vidéos et de musique perdus</Char_Desc_80>
+      <Char_Desc_45>Logiciel de récupération de média</Char_Desc_45>
+      <Char_Desc_250>Stellar Photo Recovery est un utilitaire de bricolage avancé qui récupère les photos, vidéos et fichiers audio perdus en raison de la suppression, de la corruption ou du formatage du disque dur, du SSD, des disques durs 4K, des clés USB, etc.</Char_Desc_250>
+      <Char_Desc_450>Stellar Photo Recovery est un logiciel primé, applaudi pour son taux de réussite élevé et ses fonctionnalités puissantes. Il restaure même les photos, vidéos et fichiers audio perdus supprimés de la corbeille. Vous pouvez récupérer des fichiers perdus à partir de JPEG, RAW, TIFF, PNG, MP4, MOV, etc. Le logiciel est facile à utiliser avec un processus de récupération en 3 étapes - Sélectionner, numériser et récupérer.</Char_Desc_450>
+      <Char_Desc_2000>Stellar Photo Recovery est un outil avancé de récupération de photos, de vidéos et d'audio pour les situations de perte de données complexes. Il offre un taux de réussite élevé et dispose d'une gamme de fonctionnalités puissantes pour faciliter la récupération à partir de disques de stockage de grande capacité jusqu'à 4 To. Le logiciel prend en charge la récupération à partir de disques durs, SSD, disques durs 4K, clés USB, cartes SD formatés, corrompus, inaccessibles et inaccessibles RAW et BitLocker cryptés. Stellar Photo Recovery est le meilleur choix pour récupérer les fichiers RAW de l'appareil photo ainsi que les images raster et vectorielles. Le logiciel prend en charge toutes les marques populaires de smartphones, d'appareils photo et de drones tels que Canon, Nikon, Sony, Samsung, DJI, Parrot, etc. Interface facile à naviguer, processus de numérisation personnalisé, flexibilité pour enregistrer les fichiers récupérés à l'emplacement souhaité, et la récupération de tous les formats de fichiers connus et inconnus font de Stellar Photo Recovery un logiciel convivial. La vitesse de numérisation rapide restaure des milliers de photos, vidéos et fichiers musicaux en quelques minutes seulement. De plus, vous récupérez vos photos et vidéos avec leur date/heure d'origine ainsi que la résolution, le nom et le modèle de l'appareil photo, le cas échéant. Le logiciel conserve la qualité d'origine des photos et vidéos récupérées. D'autres fonctionnalités distinctes incluent la prévisualisation des fichiers multimédias trouvés; Analyse approfondie - au cas où vous n'obtiendriez pas les résultats souhaités lors d'une analyse rapide initiale ; Informations SMART des lecteurs; et la possibilité d'enregistrer l'analyse et de reprendre la récupération plus tard à votre convenance.</Char_Desc_2000>
+    </French>
+    <German>
+      <Char_Desc_2000>Stellar Photo Recovery ist ein fortschrittliches Foto-, Video- und Audio-Wiederherstellungstool für komplexe Datenverlustsituationen. Es bietet eine hohe Erfolgsquote und verfügt über eine Reihe leistungsstarker Funktionen, um die Wiederherstellung von Speicherlaufwerken mit großer Kapazität bis zu 4 TB zu erleichtern.Die Software unterstützt die Wiederherstellung von Festplatten, SSDs, 4K-Festplatten, USB-Laufwerken, formatierten, beschädigten, unzugänglichen und unzugänglichen RAW- und Mit BitLocker verschlüsselte SD-Karten. Stellar Photo Recovery ist die beste Wahl, um Kamera-RAW-Dateien sowie Raster- und Vektorbilder wiederherzustellen. Die Software unterstützt alle gängigen Marken von Smartphones, Kameras und Drohnen wie Canon, Nikon, Sony, Samsung, DJI, Parrot usw. Einfach zu navigierende Benutzeroberfläche, personalisierter Scanprozess, Flexibilität beim Speichern wiederhergestellter Dateien an einem gewünschten Ort und Wiederherstellung aller bekannten und unbekannten Dateiformate machen Stellar Photo Recovery benutzerfreundlich. Die schnelle Scangeschwindigkeit stellt Tausende von Fotos, Videos und Musikdateien in nur wenigen Minuten wieder her. Außerdem stellen Sie Ihre Fotos und Videos mit Originaldatum/-uhrzeit sowie ggf. Auflösung, Name und Modell der Kamera wieder her. Die Software behält die Originalqualität der wiederhergestellten Fotos und Videos bei. Andere besondere Funktionen umfassen die Vorschau gefundener Mediendateien; Tiefenscan - falls Sie während eines ersten Schnellscans nicht die gewünschten Ergebnisse erhalten; Informationen zum SMART-Leser; und die Möglichkeit, den Scan zu speichern und die Wiederherstellung später nach Belieben fortzusetzen.</Char_Desc_2000>
+      <Char_Desc_450>Stellar Photo Recovery ist eine preisgekrönte Software, die für ihre hohe Erfolgsrate und ihre leistungsstarken Funktionen bekannt ist. Es stellt sogar verlorene Fotos, Videos und Audiodateien wieder her, die aus dem Papierkorb gelöscht wurden. Sie können verlorene Dateien von RAW, TIFF, PNG, MP4 MOV usw. wiederherstellen. Die Software ist mit einem 3-stufigen Wiederherstellungsprozess einfach zu bedienen - Auswählen, Scannen und Wiederherstellen</Char_Desc_450>
+      <Char_Desc_250>Stellar Photo Recovery ist ein fortschrittliches Do-it-yourself-Dienstprogramm, das Fotos, Videos und Audiodateien wiederherstellt, die durch Löschen, Beschädigung oder Formatierung von HDD, 4K-Festplatten, USB-Laufwerken usw. verloren gegangen sind.</Char_Desc_250>
+      <Char_Desc_80>Schnelle Möglichkeit, verlorene Fotos Videos und Musikdateien wiederherzustellen</Char_Desc_80>
+      <Char_Desc_45>Wiederherstellen von Foto, Video und Audio.</Char_Desc_45>
+      <Keywords>Fotowiederherstellung, Fotowiederherstellungssoftware, Wiederherstellung gelöschter Fotos, Wiederherstellen von Fotos, Stellar-Fotowiederherstellung</Keywords>
+    </German>
+    <Italian>
+      <Keywords>Recupero foto, software di recupero foto, recupero foto cancellate, recupero foto, recupero foto stellare</Keywords>
+      <Char_Desc_45>Recupera foto, video e audio.</Char_Desc_45>
+      <Char_Desc_80>Modo rapido per recuperare foto, video e file musicali persi</Char_Desc_80>
+      <Char_Desc_250>Stellar Photo Recovery è un software pluripremiato noto per il suo alto tasso di successo e le sue potenti funzionalità. Recupera anche foto, video e file audio persi cancellati dal Cestino. Puoi recuperare i file persi da RAW, TIFF, PNG, MP4 MOV ecc</Char_Desc_250>
+      <Char_Desc_450>Stellar Photo Recovery è un software pluripremiato noto per il suo alto tasso di successo e le sue potenti funzionalità. Recupera anche foto, video e file audio persi cancellati dal Cestino. Puoi recuperare i file persi da RAW, TIFF, PNG, MP4 MOV, ecc. Il software è facile da usare con un processo di ripristino in 3 fasi: seleziona, scansiona e ripristina</Char_Desc_450>
+      <Char_Desc_2000>Stellar Photo Recovery è uno strumento avanzato di recupero di foto, video e audio per situazioni complesse di perdita di dati. Offre un alto tasso di successo e ha una serie di potenti funzionalità per rendere facile il ripristino di unità di archiviazione di grande capacità fino a 4 TB, il software supporta disco rigido, SSD, disco rigido 4K, unità USB, RAW formattato, danneggiato, inaccessibile e inaccessibile e BitLocker schede SD crittografate. Stellar Photo Recovery è la scelta migliore per recuperare i file RAW della fotocamera, nonché le immagini raster e vettoriali. Il software supporta tutte le marche più diffuse di smartphone, fotocamere e droni come Canon, Nikon, Sony, Samsung, DJI, Parrot ecc. Interfaccia utente facile da navigare, processo di scansione personalizzato, flessibilità per salvare i file recuperati nella posizione desiderata e ripristinare tutti i noti e formati di file sconosciuti rendono Stellar Photo Recovery facile da usare. La velocità di scansione veloce recupera migliaia di foto, video e file musicali in pochi minuti. Puoi anche ripristinare le tue foto e i tuoi video con la data/ora originale e, se necessario, la risoluzione, il nome e il modello della fotocamera. Il software manterrà la qualità originale delle foto e dei video recuperati. Altre funzioni speciali includono l'anteprima dei file multimediali trovati; Scansione approfondita - nel caso in cui non si ottengano i risultati desiderati durante una scansione rapida iniziale; Informazioni sul lettore SMART; e la possibilità di salvare la scansione e riprendere il ripristino in seguito a piacimento.</Char_Desc_2000>
+    </Italian>
+    <Spanish>
+      <Keywords>Recuperación de fotos, software de recuperación de fotos, recuperación de fotos eliminadas, recuperación de fotos, recuperación de fotos estelares</Keywords>
+      <Char_Desc_45>Recupera fotos, videos y audios.</Char_Desc_45>
+      <Char_Desc_80>Manera rápida de recuperar fotos, videos y archivos de música perdidos</Char_Desc_80>
+      <Char_Desc_250>Stellar Photo Recovery es un software galardonado conocido por su alta tasa de éxito y sus potentes funciones. También recupera fotos, videos y archivos de audio perdidos eliminados de la Papelera de reciclaje.</Char_Desc_250>
+      <Char_Desc_450>Stellar Photo Recovery es un software galardonado conocido por su alta tasa de éxito y sus potentes funciones. También recupera fotos perdidas, videos y archivos de audio eliminados de la Papelera de reciclaje. Puede recuperar archivos perdidos de RAW, TIFF, PNG, MP4 MOV, etc. El software es fácil de usar con un proceso de restauración de 3 pasos: seleccionar, escanear y restaurar</Char_Desc_450>
+      <Char_Desc_2000>Stellar Photo Recovery es una herramienta avanzada de recuperación de fotos, videos y audio para situaciones complejas de pérdida de datos. Ofrece una alta tasa de éxito y tiene una serie de funciones potentes para facilitar la restauración de unidades de almacenamiento de gran capacidad de hasta 4 TB, el software admite disco duro, SSD, disco duro 4K, unidad USB, RAW formateado, dañado, inaccesible e inaccesible y tarjetas SD cifradas con BitLocker. Stellar Photo Recovery es la mejor opción para recuperar archivos RAW de la cámara, así como imágenes rasterizadas y vectoriales. El software es compatible con todas las marcas populares de teléfonos inteligentes, cámaras y drones como Canon, Nikon, Sony, Samsung, DJI, Parrot, etc. La interfaz de usuario fácil de navegar, el proceso de escaneo personalizado, la flexibilidad para guardar los archivos recuperados en la ubicación deseada y restaurar todos los formatos de archivo conocidos y desconocidos hacen que Stellar Photo Recovery sea fácil de usar. La rápida velocidad de escaneo recupera miles de fotos, videos y archivos de música en minutos. También puede restaurar sus fotos y videos con la fecha / hora original y, si es necesario, la resolución, el nombre y el modelo de la cámara. El software mantendrá la calidad original de las fotos y videos recuperados. Otras características especiales incluyen la vista previa de los archivos multimedia encontrados; Escaneo profundo: en caso de que no obtenga los resultados deseados durante un escaneo rápido inicial; Información del jugador INTELIGENTE; y la capacidad de guardar el escaneo y reanudar la restauración más tarde a voluntad.</Char_Desc_2000>
+    </Spanish>
+  </Program_Descriptions>
+</XML_DIZ_INFO>
